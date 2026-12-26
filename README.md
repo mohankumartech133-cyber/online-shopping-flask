@@ -2,7 +2,7 @@
 
 Online shop built with Python, Flask and SQLite.
 
-**Live demo:** https://mohankumarl.pythonanywhere.com
+**Live demo:** https://mohankumarl.pythonanywhere.com/shop
 
 ## Features
 
